@@ -32,7 +32,10 @@ I'm a Software Quality Assurance Specialist dedicated to ensuring software relia
 
 <p align="left">
   <img src="https://img.shields.io/badge/Playwright-45BA4B?style=for-the-badge&logo=Playwright&logoColor=white" alt="Playwright" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
 
 ### Databases & version control
@@ -54,22 +57,34 @@ I'm a Software Quality Assurance Specialist dedicated to ensuring software relia
 
 ## 🚀 Featured projects
 
-### [QA Portfolio](https://suryani-lestari.my.id)
+### [QA Portfolio](https://suryani-lestari.my.id) ([repo](https://github.com/sles1401/suryani-s-qa-portfolio))
 
-Live portfolio with project case studies, sanitized testing evidence, and a one-page CV. The site itself is audited for accessibility, performance, and SPA routing.
+Live portfolio with project case studies, sanitized testing evidence, and a one-page CV. Audited in CI with **50+ Playwright specs** (cross-browser, `axe` accessibility, visual regression) and Lighthouse performance budgets.
 
-### [HMS QA Hub Pro](https://hms-qa-hub-pro.vercel.app/)
+### [SauceDemo E2E QA Portfolio](https://github.com/sles1401/sauce-demo)
+
+End-to-end QA workflow on SauceDemo: test plan, 18 manual test cases, bug reports, exploratory notes, and **Playwright (JS) + Page Object Model** automation with GitHub Actions CI.
+
+### [HMS QA Hub Pro](https://hms-qa-hub-pro.vercel.app/) ([repo](https://github.com/sles1401/hms-qa-hub-pro))
 
 A custom QA management platform designed to track test execution, manage test cases, and visualize real-time bug reports.
 
-- **Key features:** test case tracking, bug reporting analytics, automation learning roadmap
+- **Key features:** test case tracking, defect/SLA bug tracker, PDF/Excel reporting, Supabase auth & private vault
+
+### [Manual Testing Portfolio — OrangeHRM](https://github.com/sles1401/manual-test)
+
+Structured manual QA documentation: test plan, 62 test cases, bug report templates, exploratory charters, and traceability matrix.
+
+### [AI Test Case Generator](https://github.com/sles1401/ai-test-case-generator)
+
+Web utility for QA Engineers to transform requirements into structured test case tables or BDD Gherkin scenarios with CSV/Excel/Markdown export.
 
 ## 🎯 Automation learning roadmap
 
 - [x] Manual testing & test case design
-- [x] UI automation with Playwright (in progress)
-- [ ] API automation testing (Rest-Assured / Playwright)
-- [ ] CI/CD integration for QA workflows (GitHub Actions)
+- [x] UI automation with Playwright (Page Object Model, fixtures, visual & `axe` accessibility testing)
+- [x] CI/CD integration for QA workflows (GitHub Actions)
+- [ ] Automated API testing in CI (Playwright API / Newman)
 
 ## ⚡ GitHub stats
 
